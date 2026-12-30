@@ -34,6 +34,9 @@
     "test:engines": "echo \"Config files only - no tests\"",
     "version": "echo \"Config files only - no version\""
   },
+  "devDependencies": {
+    "ts-dev-stack": "*"
+  },
   "engines": {
     "node": ">=0.8"
   }

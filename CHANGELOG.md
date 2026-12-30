@@ -13,3 +13,9 @@ All notable changes to tsds-config are documented here.
 ### Changed
 
 - `biome.json` no longer names a biome schema version, so biome stops printing "The configuration schema version does not match the CLI version" each time it is newer than the config. The settings are unchanged.
+
+## [1.0.9] - 2026-11-16
+
+### Changed
+
+- `biome.json` turns off `noComponentHookFactories` for files under `test/`, so components can be defined inside tests.
